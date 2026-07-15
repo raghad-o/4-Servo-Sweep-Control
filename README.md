@@ -19,7 +19,7 @@ The system uses four servo motors connected to an Arduino board. The motors are 
 
 ## Simulation Video
 
-[Watch the simulation](simulation.mp4)
+[Watch the simulation](https://github.com/user-attachments/assets/a770e7ac-801d-4c16-b654-9001c743e475)
 
 ## Files
 - `4_servo_sweep_control.ino` - Arduino code for controlling the servo motors.
