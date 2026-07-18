@@ -29,3 +29,8 @@ The system uses four servo motors connected to an Arduino board. The motors are 
 
 ## Implementation
 The program uses the Arduino Servo library to control four servo motors. The `millis()` function is used to control the movement duration, and after the specified time, all motors are moved to the 90-degree position.
+
+## Tinkercad Simulation
+
+**Simulation Link:**  
+[Tinkercad Project](https://www.tinkercad.com/things/kmBiVS11OeA-4-servo-sweep-control?sharecode=pDYCbwQLs_sdxakM1Wl23UUxFGtEMdlsKDjLbgGAnBo)
